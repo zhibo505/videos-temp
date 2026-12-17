@@ -1,1 +1,1 @@
-Puente temporal de la sesión Italia/Alemania (noche del 15 al 16-dic). Se vacía al acabar.
+Vídeos de Flamaz en espera de programarse. Se quitan en cuanto están programados.
